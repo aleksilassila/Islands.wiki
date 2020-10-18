@@ -15,9 +15,9 @@ Islands generate in a grid layout where each island has area of 100x100 by defau
 
 ## Files
 
-**islands.yml** keeps tracks of all the islands: You can find each island's position, name and all the other data there. Each island is assigned an "islandId", that is formed based on the island's position in above grid. For example, islandId "2x2" means that the island's position in the grid above is (2, 2). In this case, the island would be the number 6 above.
+`islands.yml` keeps tracks of all the islands: You can find each island's position, name and all the other data there. Each island is assigned an "islandId", that is formed based on the island's position in above grid. For example, islandId "2x2" means that the island's position in the grid above is (2, 2). In this case, the island would be the number 6 above.
 
-**`biomeCache.yml`** holds a list of biome coordinates. Each coordinate points to corresponding biome in `islandsSource` world.
+`biomeCache.yml` holds a list of biome coordinates. Each coordinate points to corresponding biome in `islandsSource` world.
 This file gets overwritten whenever new `islandsSource` world gets generated (=the source seed changes).
 
 If you have WorldEdit installed, you will also find a folder called `shapes` next to other .ymls. There you can store your .schematic files that are used as island shapes. Read more about custom island shapes [here](Island Shapes).
