@@ -1,0 +1,49 @@
+# Config.yml
+
+Here's an example config.yml with comments. When setting up the plugin for the first time, make sure `islandsWorldName` is set to right value (Preferably same as `level-name` in server.properties). World defined in `islandsWorldName` is the one where islands are generated.
+
+``` yaml
+defaultIslandLimit: 2
+groupLimits:                            # Requires vault to work, all limits can be bypassed with islands.bypass.islandLimit
+  staff: 5
+
+islandSizes:                            # Island sizing. You can add or remove as many sizes as you want.
+  BIG: 80                               # NORMAL is the fallback size. At least 1 size has to be defined.
+  NORMAL: 64
+  SMALL: 32
+
+islandShapes:                           # Island shapes. Shapes are located in plugins/Islands/schematics/
+  SMALL: shape_small                    # Format: islandSize: fileNameWithoutExtension
+
+replaceOnGeneration:                    # Replace blocks when generating new island. Format: toReplace: replaceWith
+  iron_ore: stone
+  gold_ore: stone
+  coal_ore: stone
+
+generation:
+  searchJump: 8                         # How man blocks should be skipped when looking for biomes, bigger faster
+  searchArea: 3500                      # Biome search area, smaller faster. Increase this if you want more biomes to be available.
+  islandSpacing: 100                    # At least the size of island.BIG + 4. Space between island centres.
+  islandVerticalSpacing: 50             # Vertical space between two islands next to each other. 
+  generationDelayInTicks: 0.3           # 2 Will generate 1 row per 2 ticks, 0.5 will generate 2 rows per 1 tick.
+  maxVariationsPerBiome: 5              # Max locations generated for each biome, lower the value to speed up server startup.
+
+disableMobsOnIslands: true
+tpCooldownTime: 10                      # /home and /visit cooldown after damage.
+illegalIslandNames:                     # Blocked island names. Useful if you want to reserve name for "official" island
+  - spawn
+biomeBlacklist:                         # These biomes do not get picked up by island generator.
+  - DEEP_OCEAN                          # Ocean biomes work poorly with islands.
+  - DEEP_WARM_OCEAN
+  - DEEP_LUKEWARM_OCEAN
+  - DEEP_COLD_OCEAN
+  - DEEP_FROZEN_OCEAN
+  - SHATTERED_SAVANNA
+  - SHATTERED_SAVANNA_PLATEAU
+  - MOUNTAINS
+  - GRAVELLY_MOUNTAINS
+  - MODIFIED_GRAVELLY_MOUNTAINS
+wildernessCoordinateMultiplier: 4       # Player's x and z coordinates gets multiplied by this value when they jump to wilderness.
+islandsWorldName: world
+wildernessWorldName: wilderness
+```
