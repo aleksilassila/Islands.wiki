@@ -20,7 +20,7 @@ Islands generate in a grid layout where each island has area of 100x100 by defau
 `biomeCache.yml` holds a list of biome coordinates. Each coordinate points to corresponding biome in `islandsSource` world.
 This file gets overwritten whenever new `islandsSource` world gets generated (=the source seed changes).
 
-If you have WorldEdit installed, you will also find a folder called `shapes` next to other .ymls. There you can store your .schematic files that are used as island shapes. Read more about custom island shapes [here](Island Shapes).
+If you have WorldEdit installed, you will also find a folder called `shapes` next to other .ymls. There you can store your .schematic files that are used as island shapes. Read more about custom island shapes [here](Island-Shapes).
 
 You can change the biome search area in `config.yml` to increase the variety of available biomes.
 To combat increasing server start time, you can lower `generation.maxVariationsPerBiome` and 
