@@ -18,9 +18,9 @@ You may want to also make sure that `level-name` in `server.properties` matches 
 This is because the world specified in `level-name` holds player inventory data. If you set up automatic `wilderness` wipes, make sure you are not using the world specified in `level-name` as wilderness.
 
 That's all you need. However, this plugin can do much more than that. Check out these pages to further customise Islands:
-- [config.yml and other .ymls]
-- [How does the plugin work?]
-- [Custom Island Shapes]
+- [config.yml](config.yml)
+- [How does the plugin work?](How does it work?)
+- [Custom Island Shapes](Island Shapes)
 
 ## Support
 
