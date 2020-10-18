@@ -21,6 +21,7 @@ That's all you need. However, this plugin can do much more than that. Check out 
 - [config.yml](config.yml)
 - [How does the plugin work?](How-does-it-work)
 - [Custom Island Shapes](Island-Shapes)
+- [Commands And Permissions](Commands-And-Permissions)
 
 ## Support
 
