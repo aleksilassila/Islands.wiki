@@ -1,6 +1,6 @@
 # Config.yml
 
-Here's an example config.yml with comments. When setting up the plugin for the first time, make sure `islandsWorldName` is set to right value (Preferably same as `level-name` in server.properties). World defined in `islandsWorldName` is the one where islands are generated.
+Here's an example config.yml with comments. When setting up the plugin for the first time, make sure `islandsWorldName` is set to right value (Preferably the same as `level-name` in server.properties). World defined in `islandsWorldName` is the one where islands are generated.
 
 ``` yaml
 defaultIslandLimit: 2
