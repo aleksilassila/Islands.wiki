@@ -19,7 +19,7 @@ This is because the world specified in `level-name` holds player inventory data.
 
 That's all you need. However, this plugin can do much more than that. Check out these pages to further customise Islands:
 - [config.yml](config.yml)
-- [How does the plugin work?](How-does-it-work?)
+- [How does the plugin work?](How-does-it-work)
 - [Custom Island Shapes](Island Shapes)
 
 ## Support
