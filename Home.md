@@ -35,10 +35,10 @@ You can change the world name with `wildernessWorldName` in the plugin config.
 
 
 That's all you need. However, this plugin can do much more than that. Check out these pages to further customise Islands:
+- [Commands And Permissions](Commands-And-Permissions)
 - [config.yml](config.yml)
 - [How does the plugin work?](How-does-it-work)
 - [Custom Island Shapes](Island-Shapes)
-- [Commands And Permissions](Commands-And-Permissions)
 
 ## Support
 
