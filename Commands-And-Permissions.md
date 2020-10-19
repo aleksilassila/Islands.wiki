@@ -35,21 +35,22 @@
 
 | Permission                      | Affect                                  |
 |---------------------------------|-----------------------------------------|
-| `islands.command`               | Use /islands command.                   |
-| `islands.command.create`        | Create island (Don't forget this)       |
-| `islands.command.create.<size>` | Create / regenerate island with defined size |
+| `islands.command`               | Use /islands command. (True by default) |
+| `islands.command.create`        | Create island (True by default)         |
+| `islands.command.create.<size>` | Create / regenerate island with defined size (True by default) |
 | `islands.command.create.custom` | Create / regenerate custom sized island |
 | `islands.command.regenerate`    | Regenerate island                       |
 | `islands.command.delete`        | Delete island                           |
 | `islands.command.give`          | Give island                             |
 | `islands.command.name`          | Name island                             |
 | `islands.command.unname`        | Unname island                           |
-| `islands.command.home`          | Use /home command                       |
-| `islands.command.home.list`     | Use /homes command                      |
+| `islands.command.home`          | Use /home command (True by default)     |
+| `islands.command.home.list`     | Use /homes command (True by default)    |
 | `islands.command.turst`         | Trust person                            |
 | `islands.command.turst.list`    | List island's trusted players           |
 | `islands.command.untrust`       | Untrust person                          |
-| `islands.command.visit`         | Visit island                            |
+| `islands.command.visit`         | Visit island (True by default)          |
+| `islands.command.setspawn`      | Set island spawnpoint (True by default) |
 
 About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<yourSize>`). Players will need that permission or `islands.command.create.*` to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
@@ -68,3 +69,4 @@ About defined island sizes: When you define an island size, you will also create
 | `islands.bypass.untrust`     | Remove trusted person from anyone's island                              |
 | `islands.bypass.protection`  | Interact with anyone's island                                           |
 | `islands.bypass.home`        | Use /home from anywhere                                                 |
+| `islands.bypass.setspawn`    | Use /island setspawn on anyone's island                                 |
