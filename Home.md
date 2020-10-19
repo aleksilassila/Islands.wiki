@@ -17,6 +17,23 @@ Replace `<Islands World Name>` with the **value of** `islandsWorldName` from `pl
 You may want to also make sure that `level-name` in `server.properties` matches `islandsWorldName`.
 This is because the world specified in `level-name` holds player inventory data. If you set up automatic `wilderness` wipes, make sure you are not using the world specified in `level-name` as wilderness.
 
+**Should you not set the world generator for `islands` world, your islands will spawn in normal world instead of an empty one.**
+
+Also it is recommended to allocate > 2GB of memory (bare minimum!) to the server, 
+since the plugin needs 2 additional worlds to be active (wilderness and islandSource worlds).
+If you experience server freezes when creating an island (like my demo server), 
+it's probably because your server can't handle all the worlds.
+
+### Optional
+
+You can set a specific island as default spawn island for new players.
+To do so, set `isSpawn: true` for the target island in `islands.yml`.
+
+The plugin will generate `wilderness` world for you, which is where players will spawn when they jump off their island.
+You can change the world name with `wildernessWorldName` in the plugin config.
+*Unless `wildernessWorldName` is the same as `level-name`, deleting this world should not wipe players' inventories.*
+
+
 That's all you need. However, this plugin can do much more than that. Check out these pages to further customise Islands:
 - [config.yml](config.yml)
 - [How does the plugin work?](How-does-it-work)
