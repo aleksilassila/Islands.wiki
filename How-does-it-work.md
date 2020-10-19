@@ -17,6 +17,8 @@ Islands generate in a grid layout where each island has area of 100x100 by defau
 
 `islands.yml` keeps tracks of all the islands: You can find each island's position, name and all the other data there. Each island is assigned an "islandId", that is formed based on the island's position in above grid. For example, islandId "2x2" means that the island's position in the grid above is (2, 2). In this case, the island would be the number 6 above.
 
+Generally you don't need to touch this file, however, to set island as default spawn island, you want to add `isSpawn: true` under that island.
+
 `biomeCache.yml` holds a list of biome coordinates. Each coordinate points to corresponding biome in `islandsSource` world.
 This file gets overwritten whenever new `islandsSource` world gets generated (=the source seed changes).
 
