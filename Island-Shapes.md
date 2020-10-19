@@ -6,14 +6,7 @@ Islands allows configuring custom shapes in form of schematic files to act like 
 
 ## Configuring Shapes
 
-You can find example shapes I have made [here](https://github.com/aleksilassila/Islands/tree/master/shapes). To use shape with Islands, move the shape to `plugins/Islands/shapes`. You can create these shapes with WorldEdit's `//schem save` command (See [Creating Shapes](#Creating-Shapes) below). You can associate a shape from `shapes/` with island size in `config.yml`. For example, the following lines associate `plugins/Islands/shapes/shape_small.schem` with SMALL island size, causing every small island to generate in that specific shape:
-
-```yaml
-islandShapes:
-  SMALL: shape_small
-```
-
-Make sure that the island size is also defined in your `config.yml`. You don't have to write file extension when defining the shape, but the file must have .schematic or .schem extension.
+You can find example shapes I have made [here](https://github.com/aleksilassila/Islands/tree/master/shapes). To use shape with Islands, move the shape to `plugins/Islands/shapes`. You can create these shapes with WorldEdit's `//schem save` command (See [Creating Shapes](#Creating-Shapes) below). After dragging shape to `shapes/` folder, it will be enabled for islands that have the same width as the schematic file in question. For example, the [shape_small.schem](https://github.com/aleksilassila/Islands/blob/master/shapes/shape_small.schem) will target all islands that are 32x32 (small islands by default). That's because the schematic in question has width of 32 blocks. For a file to be recognised it must have .schematic or .schem extension (And be a valid schematic file of course). If a shape was enabled successfully, you will get a console message that states the file name and the island size that will be using that shape.
 
 ## Creating Shapes
 
