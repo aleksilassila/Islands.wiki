@@ -33,24 +33,24 @@
 
 ## Commands
 
-| Permission                      | Affect                                  |
-|---------------------------------|-----------------------------------------|
-| `islands.command`               | Use /islands command. (True by default) |
-| `islands.command.create`        | Create island (True by default)         |
-| `islands.command.create.<size>` | Create / regenerate island with defined size (True by default) |
-| `islands.command.create.custom` | Create / regenerate custom sized island |
-| `islands.command.regenerate`    | Regenerate island                       |
-| `islands.command.delete`        | Delete island                           |
-| `islands.command.give`          | Give island                             |
-| `islands.command.name`          | Name island                             |
-| `islands.command.unname`        | Unname island                           |
-| `islands.command.home`          | Use /home command (True by default)     |
-| `islands.command.home.list`     | Use /homes command (True by default)    |
-| `islands.command.turst`         | Trust person                            |
-| `islands.command.turst.list`    | List island's trusted players           |
-| `islands.command.untrust`       | Untrust person                          |
-| `islands.command.visit`         | Visit island (True by default)          |
-| `islands.command.setspawn`      | Set island spawnpoint (True by default) |
+| Permission                      | Affect                                       |
+|---------------------------------|----------------------------------------------|
+| `islands.command`               | Use /islands command. (True by default)      |
+| `islands.command.create`        | Create island (True by default)              |
+| `islands.command.create.<size>` | Create / regenerate island with defined size |
+| `islands.command.create.custom` | Create / regenerate custom sized island      |
+| `islands.command.recreate`      | Recreate island (True by default)            |
+| `islands.command.delete`        | Delete island                                |
+| `islands.command.give`          | Give island                                  |
+| `islands.command.name`          | Name island                                  |
+| `islands.command.unname`        | Unname island                                |
+| `islands.command.home`          | Use /home command (True by default)          |
+| `islands.command.home.list`     | Use /homes command (True by default)         |
+| `islands.command.turst`         | Trust person                                 |
+| `islands.command.turst.list`    | List island's trusted players                |
+| `islands.command.untrust`       | Untrust person                               |
+| `islands.command.visit`         | Visit island (True by default)               |
+| `islands.command.setspawn`      | Set island spawnpoint (True by default)      |
 
 About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<yourSize>`). Players will need that permission or `islands.command.create.*` to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
@@ -59,7 +59,7 @@ About defined island sizes: When you define an island size, you will also create
 | Permission                   | Affect                                                                  |
 |------------------------------|-------------------------------------------------------------------------|
 | `islands.bypass.islandLimit` | Ignore island create limit                                              |
-| `islands.bypass.regenerate`  | Regenerate anyone's island                                              |
+| `islands.bypass.recreate`    | Recreate anyone's island                                                |
 | `islands.bypass.delete`      | Delete anyone's island                                                  |
 | `islands.bypass.give`        | Transfer any island's ownership / remove owner if no arguments provided |
 | `islands.bypass.name`        | Name anyone's island                                                    |
