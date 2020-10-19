@@ -52,7 +52,7 @@
 | `islands.command.visit`         | Visit island (True by default)               |
 | `islands.command.setspawn`      | Set island spawnpoint (True by default)      |
 
-About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<yourSize>`). Players will need that permission or `islands.command.create.*` to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
+About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<size>`). Players will need that permission to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
 ## Bypasses
 
