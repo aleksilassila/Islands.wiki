@@ -37,9 +37,7 @@
 |---------------------------------|-----------------------------------------|
 | `islands.command`               | Use /islands command.                   |
 | `islands.command.create`        | Create island (Don't forget this)       |
-| `islands.command.create.small`  | Create / regenerate small island        |
-| `islands.command.create.normal` | Create / regenerate normal island       |
-| `islands.command.create.big`    | Create / regenerate big island          |
+| `islands.command.create.<size>` | Create / regenerate island with defined size |
 | `islands.command.create.custom` | Create / regenerate custom sized island |
 | `islands.command.regenerate`    | Regenerate island                       |
 | `islands.command.delete`        | Delete island                           |
@@ -52,6 +50,8 @@
 | `islands.command.turst.list`    | List island's trusted players           |
 | `islands.command.untrust`       | Untrust person                          |
 | `islands.command.visit`         | Visit island                            |
+
+About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<yourSize>`). Players will need that permission or `islands.command.create.*` to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
 ## Bypasses
 
