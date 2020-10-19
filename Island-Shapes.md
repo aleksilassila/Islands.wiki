@@ -6,7 +6,7 @@ Islands allows configuring custom shapes in form of schematic files to act like 
 
 ## Configuring Shapes
 
-You can find example shapes I have made [here](https://github.com/aleksilassila/Islands/tree/master/shapes). To use shape with Islands, move the shape to `plugins/Islands/shapes`. You can create these shapes with WorldEdit's `//schem save` command (See [Creating Shapes](#Creating-Shapes) below). You can associate a shape from `shapes/` with island size in `config.yml`. For example, following lines associate `plugins/Islands/shapes/shape_small.schem` with SMALL island size, causing every small island to generate in that specific shape:
+You can find example shapes I have made [here](https://github.com/aleksilassila/Islands/tree/master/shapes). To use shape with Islands, move the shape to `plugins/Islands/shapes`. You can create these shapes with WorldEdit's `//schem save` command (See [Creating Shapes](#Creating-Shapes) below). You can associate a shape from `shapes/` with island size in `config.yml`. For example, the following lines associate `plugins/Islands/shapes/shape_small.schem` with SMALL island size, causing every small island to generate in that specific shape:
 
 ```yaml
 islandShapes:
