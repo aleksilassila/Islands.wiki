@@ -44,5 +44,5 @@ That's all you need. However, this plugin can do much more than that. Check out 
 
 You can discuss this plugin at [SpigotMC](https://www.spigotmc.org/resources/islands-home-islands-with-biomes-for-improved-survival-experience.84303/). If you need help you can contact me there or in discord: 0x3A7F14#9316. If you find a bug, you can report it here by creating [an issue](https://github.com/aleksilassila/Islands/issues).
 
-Note that this wiki is most likely full of typos, bad grammar and I may have explained some things unclearly. If you notice any major inconveniences, feel free to edit this wiki or hit me up.
+Note that this wiki is most likely full of typos, bad grammar or I may have explained some things unclearly. If you notice any major inconveniences, feel free to edit this wiki or hit me up.
  
