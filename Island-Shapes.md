@@ -1,3 +1,26 @@
 # Custom Island Shapes
 
-This page is under construction
+![Island Shapes](https://github.com/aleksilassila/Islands/raw/master/screenshots/functionality/shapes.png?raw=true)
+
+Islands allows configuring custom shapes in form of schematic files to act like a mask when creating an island. These schematic files are located in `plugins/Islands/shapes`. This feature requires WorldEdit to be installed.
+
+## Configuring Shapes
+
+You can find example shapes I have made [here](https://github.com/aleksilassila/Islands/tree/master/shapes). To use shape with Islands, move the shape to `plugins/Islands/shapes`. You can create these shapes with WorldEdit's `//schem save` command (See [Creating Shapes](#Creating-Shapes) below). You can associate a shape from `shapes/` with island size in `config.yml`. For example, following lines associate `plugins/Islands/shapes/shape_small.schem` with SMALL island size, causing every small island to generate in that specific shape:
+
+```yaml
+islandShapes:
+  SMALL: shape_small
+```
+
+Make sure that the island size is also defined in your `config.yml`. You don't have to write file extension when defining the shape, but the file must have .schematic or .schem extension.
+
+## Creating Shapes
+
+For starters, it's important to have basic understanding of how the plugin generates islands. Every island can be horizontally divided into two parts. This division happens in the middle of the island where the highest non-burnable block is located (**When using a shape**, normally its usually the highest stone block). Use this information to create the highest layer of your mask. If you design the shape to be used for islands with size of 64x64 blocks, your topmost layer should be a circle with the diameter of 64.
+
+Below that level you can design your shape / mask pretty much how you like. What block you use doesn't matter, but I'd recommend using something simple like stone. When saving the schematic, **make sure there selection area is as small as possible while still containing your shape. The shape must have the same horizontal width as the island you designed it for.** If this is not the case, the join between shape and top part of the island will not be seamless. The same goes for the topmost layer of your shape: If you don't make it a perfect circle, the result won't be seamless.
+
+Tips for creating a good mask:
+- Start by copying an island that the shape is going to be designed for. Cut the top part of that island away where the island is the most widest. Then flip the remaining bottom half upside down and replace solid blocks with stone. Fill caves. Create the basic shape of the mask with brushes and then smooth it out. After that, plant and grow some trees around the mask, more trees closer to the middle. Then replace all the wood and leaves with sand, let the sand fall down and then replace that sand with stone. Congratulations, you have created nice stalactites for your island. Now just flip the shape again and save it as a schematic.
+- The shape's height doesn't matter, but if you make the shape insanely tall, it may cut out at the bottom when island spawns with low y-height.
