@@ -12,8 +12,9 @@ islandSizes:                            # Island sizing. You can add or remove a
   NORMAL: 64
   SMALL: 32
 
-islandShapes:                           # Island shapes. Shapes are located in plugins/Islands/schematics/
-  SMALL: shape_small                    # Format: islandSize: fileNameWithoutExtension
+islandShapes:                           # Island shapes. Shapes are located in plugins/Islands/shapes/
+  - shape_small                         # File name without .schem or .schematic extension. For example, this shape has
+                                        # width of 32, so it will be used for all islands that are 32x32.
 
 replaceOnGeneration:                    # Replace blocks when generating new island. Format: toReplace: replaceWith
   iron_ore: stone
@@ -22,9 +23,9 @@ replaceOnGeneration:                    # Replace blocks when generating new isl
 
 generation:
   searchJump: 8                         # How man blocks should be skipped when looking for biomes, bigger faster
-  searchArea: 3500                      # Biome search area, smaller faster. Increase this if you want more biomes to be available.
-  islandSpacing: 100                    # At least the size of island.BIG + 4. Space between island centres.
-  islandVerticalSpacing: 50             # Vertical space between two islands next to each other. 
+  biomeSearchArea: 3500                 # Biome search area, smaller faster. Increase this if you want more biomes to be available.
+  islandGridSpacing: 100                # At least the size of island.BIG + 4. Space between island centres.
+  islandGridVerticalSpacing: 50         # Vertical space between two islands next to each other. 
   generationDelayInTicks: 0.3           # 2 Will generate 1 row per 2 ticks, 0.5 will generate 2 rows per 1 tick.
   maxVariationsPerBiome: 5              # Max locations generated for each biome, lower the value to speed up server startup.
 
