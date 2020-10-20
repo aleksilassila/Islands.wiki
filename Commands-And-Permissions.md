@@ -72,3 +72,10 @@ About defined island sizes: When you define an island size, you will also create
 | `islands.bypass.protection`  | Interact with anyone's island                                           |
 | `islands.bypass.home`        | Use /home from anywhere                                                 |
 | `islands.bypass.setspawn`    | Use /island setspawn on anyone's island                                 |
+
+Permission groups that you'd expect are also implemented:
+ - islands.*
+ - islands.command.*
+ - islands.bypass.*
+ - islands.command.home.*
+ - islands.command.trust.* (includes untrust)
