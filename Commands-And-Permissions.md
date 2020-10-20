@@ -16,6 +16,8 @@
     + Sets island to private
 - `/island setspawn`
     + Sets island spawn point (landing point)
+- `/island save <height>`
+    + Saves island as a schematic. Requires WorldEdit to be installed. If no height is defined, it uses island size as height. This is fine as long as you are not using a shape for that island or you haven't built above the initial egg-shape of the island. If you are using a shape, you will have to set height manually.
 
 
 ## Other
