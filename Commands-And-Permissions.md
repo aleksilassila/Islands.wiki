@@ -5,7 +5,7 @@
     + Print Islands version. `/is` alias can be used with all subcommands too.
 - `/island create <biome> (<size>)`
     + Custom sizes can be configured in [config.yml](config.yml).
-- `/island regenerate <biome> (<size>)`
+- `/island recreate <biome> (<size>)`
 - `/island delete`
     + This command is meant for admins only. Do not give players access to this command for now. This command only removes the island from `islands.yml` and can cause the old island to not be cleared properly. Before using `/island delete`, use `/island regenerate <biome> small`. Regenerate command makes sure the grid plot for that island is properly cleared.
 - `/island give <player>`, transfers island ownership
