@@ -40,6 +40,8 @@ That's all you need. However, this plugin can do much more than that. Check out 
 - [How does the plugin work?](How-does-it-work)
 - [Custom Island Shapes](Island-Shapes)
 
+If you have a public server with my plugin, feel free to hit me up. I'd be happy to pay you a visit or even play a little :)
+
 ## Support
 
 You can discuss this plugin at [SpigotMC](https://www.spigotmc.org/resources/islands-home-islands-with-biomes-for-improved-survival-experience.84303/). If you need help you can contact me there or in discord: 0x3A7F14#9316. If you find a bug, you can report it here by creating [an issue](https://github.com/aleksilassila/Islands/issues).
