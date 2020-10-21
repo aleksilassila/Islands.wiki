@@ -24,17 +24,16 @@ since the plugin needs 2 additional worlds to be active (wilderness and islandSo
 If you experience server freezes when creating an island (like my demo server), 
 it's probably because your server can't handle all the worlds.
 
-### Optional
+### Optional (but recommended)
 
-You can set a specific island as default spawn island for new players.
-To do so, set `isSpawn: true` for the target island in `islands.yml`.
+You also should set `level-type` as `FLAT` in server.properties. This ensures that the "void darkness" starts at level 0.
+Normal worlds have void darkness start at around level 64, which makes the void below islands look dark if the island is located below level 64.
 
 The plugin will generate `wilderness` world for you, which is where players will spawn when they jump off their island.
 You can change the world name with `wildernessWorldName` in the plugin config.
 *Unless `wildernessWorldName` is the same as `level-name`, deleting this world should not wipe players' inventories.*
 
-
-That's all you need. However, this plugin can do much more than that. Check out these pages to further customise Islands:
+That's all you need. However, this plugin can do much more than that. Check out these pages to further customize Islands:
 - [Commands And Permissions](Commands-And-Permissions)
 - [config.yml](config.yml)
 - [How does the plugin work?](How-does-it-work)
