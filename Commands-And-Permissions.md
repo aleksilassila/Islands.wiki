@@ -48,8 +48,8 @@
 | `islands.command.unname`        | Unname island                                |
 | `islands.command.home`          | Use /home command (True by default)          |
 | `islands.command.home.list`     | Use /homes command (True by default)         |
-| `islands.command.turst`         | Trust person                                 |
-| `islands.command.turst.list`    | List island's trusted players                |
+| `islands.command.trust`         | Trust person                                 |
+| `islands.command.trust.list`    | List island's trusted players                |
 | `islands.command.untrust`       | Untrust person                               |
 | `islands.command.visit`         | Visit island (True by default)               |
 | `islands.command.setspawn`      | Set island spawnpoint (True by default)      |
