@@ -3,6 +3,9 @@
 Here's an example config.yml with comments. When setting up the plugin for the first time, make sure `islandsWorldName` is set to right value (Preferably the same as `level-name` in server.properties). World defined in `islandsWorldName` is the one where islands are generated.
 
 ``` yaml
+islandsWorldName: world
+wildernessWorldName: wilderness
+
 defaultIslandLimit: 2
 groupLimits:                            # Requires vault to work, all limits can be bypassed with islands.bypass.islandLimit
   staff: 5
@@ -21,14 +24,10 @@ generation:
   searchJump: 8                         # How man blocks should be skipped when looking for biomes, bigger faster
   biomeSearchArea: 3500                 # Biome search area, smaller faster. Increase this if you want more biomes to be available.
   islandGridSpacing: 100                # At least the size of island.BIG + 4. Space between island centres.
-  islandGridVerticalSpacing: 50         # Vertical space between two islands next to each other. 
+  islandGridVerticalSpacing: 50         # Vertical space between two islands next to each other.
   generationDelayInTicks: 0.3           # 2 Will generate 1 row per 2 ticks, 0.5 will generate 2 rows per 1 tick.
   maxVariationsPerBiome: 5              # Max locations generated for each biome, lower the value to speed up server startup.
 
-disableMobsOnIslands: true
-tpCooldownTime: 10                      # /home and /visit cooldown after damage.
-illegalIslandNames:                     # Blocked island names. Useful if you want to reserve name for "official" island
-  - spawn
 biomeBlacklist:                         # These biomes do not get picked up by island generator.
   - DEEP_OCEAN                          # Ocean biomes work poorly with islands.
   - DEEP_WARM_OCEAN
@@ -40,7 +39,11 @@ biomeBlacklist:                         # These biomes do not get picked up by i
   - MOUNTAINS
   - GRAVELLY_MOUNTAINS
   - MODIFIED_GRAVELLY_MOUNTAINS
+
+disableMobsOnIslands: true
+tpCooldownTime: 10                      # /home and /visit cooldown after damage.
+illegalIslandNames:                     # Blocked island names. Useful if you want to reserve name for "official" island
+#  - spawn
 wildernessCoordinateMultiplier: 4       # Player's x and z coordinates gets multiplied by this value when they jump to wilderness.
-islandsWorldName: world
-wildernessWorldName: wilderness
+locale: en
 ```
