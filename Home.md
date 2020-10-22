@@ -38,6 +38,7 @@ That's all you need. However, this plugin can do much more than that. Check out 
 - [config.yml](config.yml)
 - [How does the plugin work?](How-does-it-work)
 - [Custom Island Shapes](Island-Shapes)
+- [Custom messages and locales](Messages-And-Locales)
 
 If you have a public server with my plugin, feel free to hit me up. I'd be happy to pay you a visit or even play a little :)
 
