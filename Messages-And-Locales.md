@@ -2,7 +2,7 @@
 
 Islands supports user-defined locales or custom messages the same way EssentialsX plugin supports them. You can change the plugin language by editing `locale` field in config.yml. Currently the plugin is only translated to English though. If you have made a translation, consider supporting the plugin and submitting the locale to be available to everyone.
 
-# Custom messages
+# Creating a custom locale
 
 Locales can be used to customize the look of plugin messages or to translate the plugin. Islands uses java's Resource Bundles, and works much like Essentials' custom messages. The explanation below on how to create your own messages file is based on [Essentials' Wiki page on locales](https://wiki.mc-ess.net/wiki/Locale):
 
