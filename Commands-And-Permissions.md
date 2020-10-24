@@ -3,9 +3,11 @@
 ## Island Managment
 - `/island`, `/is`
     + Print Islands version. `/is` alias can be used with all subcommands too.
-- `/island create <biome> (<size>)`
+- `/island create (<biome> <size>)`
+    + Call without arguments will open creation GUI.
     + Custom sizes can be configured in [config.yml](config.yml).
-- `/island recreate <biome> (<size>)`
+- `/island recreate (<biome> <size>)`
+    + Call without arguments will open creation GUI.
 - `/island delete`
     + This command is meant for admins only. Do not give players access to this command for now. This command only removes the island from `islands.yml` and can cause the old island to not be cleared properly. Before using `/island delete`, use `/island regenerate <biome> small`. Regenerate command makes sure the grid plot for that island is properly cleared.
 - `/island give <player>`, transfers island ownership
@@ -74,6 +76,9 @@ About defined island sizes: When you define an island size, you will also create
 | `islands.bypass.protection`  | Interact with anyone's island                                           |
 | `islands.bypass.home`        | Use /home from anywhere                                                 |
 | `islands.bypass.setspawn`    | Use /island setspawn on anyone's island                                 |
+| `islands.bypass.econonmy`    | Bypass economy restrictions, islands are free                           |
+| `islands.bypass.queue`       | New queue items will be before all the others                           |
+| `islands.bypass.queue.limit` | You can have multiple queue items instead of just one at time.          |
 
 Permission groups that you'd expect are also implemented:
  - islands.*
