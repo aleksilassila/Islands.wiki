@@ -17,7 +17,7 @@ Replace `<Islands World Name>` with the **value of** `islandsWorldName` from `pl
 You may want to also make sure that `level-name` in `server.properties` matches `islandsWorldName`.
 This is because the world specified in `level-name` holds player inventory data. If you set up automatic `wilderness` wipes, make sure you are not using the world specified in `level-name` as wilderness.
 
-**Should you not set the world generator for `islands` world, your islands will spawn in normal world instead of an empty one.**
+**Should you not set the world generator for `islands` world, your islands will spawn in normal world instead of an empty one.** If you are using Multiverse to create the world, still add the necessary lines to bukkit.yml **before** you create the world. Multiverse with this plugin is known to cause some issues with world generation.
 
 Also it is recommended to allocate > 2GB of memory (bare minimum!) to the server, 
 since the plugin needs 2 additional worlds to be active (wilderness and islandSource worlds).
