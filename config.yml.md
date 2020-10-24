@@ -55,5 +55,9 @@ tpCooldownTime: 10                      # /home and /visit cooldown after damage
 illegalIslandNames:                     # Blocked island names. Useful if you want to reserve name for "official" island
 #  - spawn
 wildernessCoordinateMultiplier: 4       # Player's x and z coordinates gets multiplied by this value when they jump to wilderness.
+voidTeleport: true                      # If enabled, void kills again in islandsWorld
+islandDamage: false                     # Enable / disable damage on islands
+restrictIslandBlockFlows: true          # Let water / lava only flow inside a sphere containing island
+disableWilderness: false                # Do not generate wilderness, do not touch unless you know what you are doing
 locale: en
 ```
