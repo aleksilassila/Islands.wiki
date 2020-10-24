@@ -50,4 +50,4 @@ Note that this wiki is most likely full of typos, bad grammar or I may have expl
 
 ## Compiling
 
-Nothing special, except the project uses IF GUI managment library. Download that and add it as a library. Make sure you extract the library to output jar. I will use maven in the future I promise
+Nothing special, except the project uses IF GUI managment library. Download that and add it as a library. Make sure you extract the library to the artifact output jar. I will use maven or something in the future I promise
