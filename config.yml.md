@@ -12,16 +12,26 @@ groupLimits:                            # Requires vault to work, all limits can
 
 islandSizes:                            # Island sizing. You can add or remove as many sizes as you want.
   BIG: 80                               # NORMAL is the fallback size. At least 1 size has to be defined.
-  NORMAL: 64
-  SMALL: 32
+  NORMAL: 64                            # For now due to bukkit api, the default sizes here can be disabled only by
+  SMALL: 32                             # setting their size as 0.
+
+islandPrices:                           # If vault has been enabled, you can set island creation prices here
+  BIG: 5000
+  NORMAL: 3000
+  SMALL: 1000
+
+economy:
+  recreateCost: 0                       # Will be added to island prices when recreating island
+  recreateSum: true                     # When enabled, recreate price will be newIslandPrice - oldIslandPrice and > 0.
 
 replaceOnGeneration:                    # Replace blocks when generating new island. Format: toReplace: replaceWith
   iron_ore: stone
   gold_ore: stone
   coal_ore: stone
+  gravel: stone
 
 generation:
-  searchJump: 8                         # How man blocks should be skipped when looking for biomes, bigger faster
+  searchJump: 6                         # How man blocks should be skipped when looking for biomes, bigger faster
   biomeSearchArea: 3500                 # Biome search area, smaller faster. Increase this if you want more biomes to be available.
   islandGridSpacing: 100                # At least the size of island.BIG + 4. Space between island centres.
   islandGridVerticalSpacing: 50         # Vertical space between two islands next to each other.
