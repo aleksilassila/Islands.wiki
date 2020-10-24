@@ -18,7 +18,8 @@
     + Sets island spawn point (landing point)
 - `/island save <height>`
     + Saves island as a schematic. Requires WorldEdit to be installed. If no height is defined, it uses island size as height. This is fine as long as you haven't built above the initial egg-shape of the island. If you have built higher than initial shape, you will have to set height manually. Save command throws an error if the file already exists or if it is unable to write the file.
-
+- `/island confirm`
+    + Confirm dangerous commands
 
 ## Other
 - `/home (<id>)`
@@ -53,6 +54,7 @@
 | `islands.command.untrust`       | Untrust person                               |
 | `islands.command.visit`         | Visit island (True by default)               |
 | `islands.command.setspawn`      | Set island spawnpoint (True by default)      |
+| `islands.command.confirm`       | Confirm dangerous commands (True by default) |
 
 About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<size>`). Players will need that permission to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
