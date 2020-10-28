@@ -17,3 +17,7 @@ Most Java IDE's will do the conversion to and from Unicode automatically.
 ## Formatting messages
 
 When you modify the messages, you may find formatting tags, such as {0} and {1}. The plugin replaces these tags with correct values, so make sure you don't accidentally delete them. If you want, you can reorder them though.
+
+## Updating
+
+For now, when the plugin finds a custom locales file, it will try to fetch all the messages from there (At least for now). When you update your plugin, make sure to also add new messages to your locales file. If a message is missing or has incorrect key, you will run into some errors.
