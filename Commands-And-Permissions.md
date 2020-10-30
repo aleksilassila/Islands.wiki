@@ -18,6 +18,8 @@
     + Sets island to private
 - `/island setspawn`
     + Sets island spawn point (landing point)
+- `/island makespawnisland`
+    + Sets island as global respawn island. If performed on island that is already set as global spawn point, it removes the spawn point.
 - `/island save <height>`
     + Saves island as a schematic. Requires WorldEdit to be installed. If no height is defined, it uses island size as height. This is fine as long as you haven't built above the initial egg-shape of the island. If you have built higher than initial shape, you will have to set height manually. Save command throws an error if the file already exists or if it is unable to write the file.
 - `/island confirm`
