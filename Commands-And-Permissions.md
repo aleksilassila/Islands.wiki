@@ -8,8 +8,8 @@
     + Custom sizes can be configured in [config.yml](config.yml).
 - `/island recreate (<biome> <size>)`
     + Call without arguments will open creation GUI.
-- `/island delete`
-    + This command is meant for admins only. Do not give players access to this command for now. This command only removes the island from `islands.yml` and can cause the old island to not be cleared properly. Before using `/island delete`, use `/island regenerate <biome> small`. Regenerate command makes sure the grid plot for that island is properly cleared.
+- `/island clear`
+    + This command is meant for admins only. Deletes island from config and clears island plot.
 - `/island give <player>`, transfers island ownership
     + It's also probably a good idea to not give players access to this command if you are planning on restricting number of islands per player. If player has permission `islands.bypass.give`, they can do `/island give` with no arguments to remove the owner (=Set island as server island). Islands with no owner are "official" islands and get special glowing effect in /visit gui menu.
 - `/island name <name>`
@@ -22,6 +22,13 @@
     + Saves island as a schematic. Requires WorldEdit to be installed. If no height is defined, it uses island size as height. This is fine as long as you haven't built above the initial egg-shape of the island. If you have built higher than initial shape, you will have to set height manually. Save command throws an error if the file already exists or if it is unable to write the file.
 - `/island confirm`
     + Confirm dangerous commands
+- `/island moderate (<player <name> / teleport <island id> / tp <island id>>)`
+    + If ran without arguments, opens a moderator gui that can be used to track players and islands, even private ones.
+    + If `player <name>` argument is provided, shows all islands owned by that player
+    + If `teleport <island id>` argument is provided, player will be teleported to that island (=can be used to visit private islands)
+- `/island info`
+    + Shows useful info about the current island
+    + If player `has islands.bypass.info` permission, they can also view private island's info and see more information like trusted players.
 
 ## Other
 - `/home (<id>)`
@@ -38,25 +45,29 @@
 
 ## Commands
 
-| Permission                      | Affect                                       |
-|---------------------------------|----------------------------------------------|
-| `islands.command`               | Use /islands command. (True by default)      |
-| `islands.command.create`        | Create island (True by default)              |
-| `islands.command.create.<size>` | Create / regenerate island with defined size |
-| `islands.command.create.custom` | Create / regenerate custom sized island      |
-| `islands.command.recreate`      | Recreate island (True by default)            |
-| `islands.command.delete`        | Delete island                                |
-| `islands.command.give`          | Give island                                  |
-| `islands.command.name`          | Name island                                  |
-| `islands.command.unname`        | Unname island                                |
-| `islands.command.home`          | Use /home command (True by default)          |
-| `islands.command.home.list`     | Use /homes command (True by default)         |
-| `islands.command.trust`         | Trust person                                 |
-| `islands.command.trust.list`    | List island's trusted players                |
-| `islands.command.untrust`       | Untrust person                               |
-| `islands.command.visit`         | Visit island (True by default)               |
-| `islands.command.setspawn`      | Set island spawnpoint (True by default)      |
-| `islands.command.confirm`       | Confirm dangerous commands (True by default) |
+| Permission                       | Affect                                       |
+|----------------------------------|----------------------------------------------|
+| `islands.command`                | Use /islands command. (True by default)      |
+| `islands.command.create`         | Create island (True by default)              |
+| `islands.command.create.<size>`  | Create / regenerate island with defined size |
+| `islands.command.create.custom`  | Create / regenerate custom sized island      |
+| `islands.command.recreate`       | Recreate island (True by default)            |
+| `islands.command.clear`          | Clear and delete island                      |
+| `islands.command.give`           | Give island                                  |
+| `islands.command.name`           | Name island                                  |
+| `islands.command.unname`         | Unname island                                |
+| `islands.command.home`           | Use /home command (True by default)          |
+| `islands.command.home.list`      | Use /homes command (True by default)         |
+| `islands.command.trust`          | Trust person                                 |
+| `islands.command.trust.list`     | List island's trusted players                |
+| `islands.command.untrust`        | Untrust person                               |
+| `islands.command.visit`          | Visit island (True by default)               |
+| `islands.command.setspawn`       | Set island spawnpoint (True by default)      |
+| `islands.command.setspawnisland` | Set island as spawn island                   |
+| `islands.command.save`           | Save island as schematic file                |
+| `islands.command.confirm`        | Confirm dangerous commands (True by default) |
+| `islands.command.moderate`       | Access island moderation                     |
+| `islands.command.info`           | Use /island info command                     |
 
 About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<size>`). Players will need that permission to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
@@ -66,7 +77,7 @@ About defined island sizes: When you define an island size, you will also create
 |------------------------------|-------------------------------------------------------------------------|
 | `islands.bypass.islandLimit` | Ignore island create limit                                              |
 | `islands.bypass.recreate`    | Recreate anyone's island                                                |
-| `islands.bypass.delete`      | Delete anyone's island                                                  |
+| `islands.bypass.clear`       | Clear and delete anyone's island                                        |
 | `islands.bypass.give`        | Transfer any island's ownership / remove owner if no arguments provided |
 | `islands.bypass.name`        | Name anyone's island                                                    |
 | `islands.bypass.unname`      | Unname anyone's island                                                  |
@@ -79,6 +90,7 @@ About defined island sizes: When you define an island size, you will also create
 | `islands.bypass.econonmy`    | Bypass economy restrictions, islands are free                           |
 | `islands.bypass.queue`       | New queue items will be before all the others                           |
 | `islands.bypass.queue.limit` | You can have multiple queue items instead of just one at time.          |
+| `islands.bypass.info`        | Show any island's info, access to more information.                     |
 
 Permission groups that you'd expect are also implemented:
  - islands.*
