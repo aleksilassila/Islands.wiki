@@ -2,7 +2,8 @@
 
 ## The Basics
 
-The plugin creates world called `islandsSource` and searches that world for biomes that are big enough for an island.
+The plugin creates world called `islandsSource` and searches that world for biomes that are big enough for an island
+(The size of biome needed for it to be picked up can be configured in config.yml using `geneation.minBiomeSize`).
 Once it finds one, it saves the location of that biome. After that, players can generate islands with that specific biome.
 These islands are all saved in a specific world, that can be set in config.yml (value of `islandsWorldName`).
 Islands generate in a grid layout where each island has area of 100x100 by default:
