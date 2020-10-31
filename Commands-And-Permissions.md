@@ -75,24 +75,26 @@ About defined island sizes: When you define an island size, you will also create
 
 ## Bypasses
 
-| Permission                   | Affect                                                                  |
-|------------------------------|-------------------------------------------------------------------------|
-| `islands.bypass.islandLimit` | Ignore island create limit                                              |
-| `islands.bypass.recreate`    | Recreate anyone's island                                                |
-| `islands.bypass.clear`       | Clear and delete anyone's island                                        |
-| `islands.bypass.give`        | Transfer any island's ownership / remove owner if no arguments provided |
-| `islands.bypass.name`        | Name anyone's island                                                    |
-| `islands.bypass.unname`      | Unname anyone's island                                                  |
-| `islands.bypass.trust`       | Add trusted person to anyone's island                                   |
-| `islands.bypass.trust.list`  | List any island's trusted players                                       |
-| `islands.bypass.untrust`     | Remove trusted person from anyone's island                              |
-| `islands.bypass.protection`  | Interact with anyone's island                                           |
-| `islands.bypass.home`        | Use /home from anywhere                                                 |
-| `islands.bypass.setspawn`    | Use /island setspawn on anyone's island                                 |
-| `islands.bypass.econonmy`    | Bypass economy restrictions, islands are free                           |
-| `islands.bypass.queue`       | New queue items will be before all the others                           |
-| `islands.bypass.queue.limit` | You can have multiple queue items instead of just one at time.          |
-| `islands.bypass.info`        | Show any island's info, access to more information.                     |
+| Permission                       | Affect                                                                          |
+|----------------------------------|---------------------------------------------------------------------------------|
+| `islands.bypass.neutralTeleport` | Allows taking neutral mobs with player to islands using /home (True by default) |
+| `islands.bypass.islandLimit`     | Ignore island create limit                                                      |
+| `islands.bypass.recreate`        | Recreate anyone's island                                                        |
+| `islands.bypass.clear`           | Clear and delete anyone's island                                                |
+| `islands.bypass.give`            | Transfer any island's ownership / remove owner if no arguments provided         |
+| `islands.bypass.name`            | Name anyone's island                                                            |
+| `islands.bypass.unname`          | Unname anyone's island                                                          |
+| `islands.bypass.trust`           | Add trusted person to anyone's island                                           |
+| `islands.bypass.trust.list`      | List any island's trusted players                                               |
+| `islands.bypass.untrust`         | Remove trusted person from anyone's island                                      |
+| `islands.bypass.protection`      | Interact with anyone's island                                                   |
+| `islands.bypass.home`            | Use /home from anywhere                                                         |
+| `islands.bypass.setspawn`        | Use /island setspawn on anyone's island                                         |
+| `islands.bypass.econonmy`        | Bypass economy restrictions, islands are free                                   |
+| `islands.bypass.queue`           | New queue items will be before all the others                                   |
+| `islands.bypass.queue.limit`     | You can have multiple queue items instead of just one at time.                  |
+| `islands.bypass.info`            | Show any island's info, access to more information.                             |
+
 
 Permission groups that you'd expect are also implemented:
  - islands.*
