@@ -35,6 +35,7 @@
 ## Other
 - `/home (<id>)`
     + Teleports to home island. Defaults to home 1 if no arguments are given.
+    + If players have `islands.bypass.neutralTeleport` (true by default), they can use this command to also teleport animals to their islands
 - `/homes`
     + List all player's islands
 - `/visit <name>`, `/vi <name>`
@@ -101,4 +102,5 @@ Permission groups that you'd expect are also implemented:
  - islands.command.*
  - islands.bypass.*
  - islands.command.home.*
+ - islands.command.create.* (includes recreate)
  - islands.command.trust.* (includes untrust)
