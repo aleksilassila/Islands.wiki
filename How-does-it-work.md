@@ -23,7 +23,7 @@ Generally you don't need to touch this file, however, to set island as default s
 `biomeCache.yml` holds a list of biome coordinates. Each coordinate points to corresponding biome in `islandsSource` world.
 This file gets overwritten whenever new `islandsSource` world gets generated (=the source seed changes).
 
-If you have WorldEdit installed, you will also find a folder called `shapes` next to other .ymls. There you can store your .schematic files that are used as island shapes. Read more about custom island shapes [here](Island-Shapes).
+If you have WorldEdit installed, you will also find a folder called `shapes` and `saves` next to other .ymls. In `shapes` you can store your .schematic files that are used as island shapes. Read more about custom island shapes [here](Island-Shapes). `saves` is used to store islands you save as schematic files.
 
 You can change the biome search area in `config.yml` to increase the variety of available biomes.
 To combat increasing server start time, you can lower `generation.maxVariationsPerBiome` and 
