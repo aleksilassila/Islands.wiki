@@ -33,6 +33,8 @@ The plugin will generate `wilderness` world for you, which is where players will
 You can change the world name with `wildernessWorldName` in the plugin config.
 *Unless `wildernessWorldName` is the same as `level-name`, deleting this world should not wipe players' inventories.*
 
+If you are using plugins that define same commands as islands (trust, visit), you can choose which command gets ran using [commands.yml](https://bukkit.gamepedia.com/Commands.yml). If you are using other home plugin with islands, you can [configure](config.yml) islands to use prefix /island before /islands:home command (/home -> /is home).
+
 That's all you need. However, this plugin can do much more than that. Check out these pages to further customize Islands:
 - [Commands And Permissions](Commands-And-Permissions)
 - [config.yml](config.yml)
