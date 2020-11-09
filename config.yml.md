@@ -6,9 +6,9 @@ Here's an example config.yml with comments. When setting up the plugin for the f
 islandsWorldName: world
 wildernessWorldName: wilderness
 
-defaultIslandLimit: 2
+defaultIslandLimit: 2                   # -1 to disable limit
 groupLimits:                            # Requires vault to work, all limits can be bypassed with islands.bypass.islandLimit
-  staff: 5
+  staff: 5                              # Groups are case-sensitive and usually they use the group's display name if there's one
 
 islandSizes:                            # Island sizing. You can add or remove as many sizes as you want.
   BIG: 80                               # NORMAL is the fallback size. At least 1 size has to be defined.
@@ -69,5 +69,5 @@ unfinishedIslandTeleports: true         # Deny teleports to island that are stil
 disableRandomBiome: false               # Disable RANDOM biome in island creation
 syncTime: true                          # Night skips will be synced between islands world and wilderness.
 homeSubcommand: false                   # If true, /home will become /island home. Useful if you are using other plugins that define /home
-locale: en
+locale: en                              # Available: en, zh_cn
 ```
