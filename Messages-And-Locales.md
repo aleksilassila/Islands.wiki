@@ -1,6 +1,6 @@
 # Locales
 
-Islands supports user-defined locales or custom messages the same way EssentialsX plugin supports them. You can change the plugin language by editing `locale` field in config.yml. Currently the plugin supports locales `en` (English) and `zh_cn` (Chinese). If you have made a translation, consider supporting the plugin and submitting the locale to be available to everyone.
+Islands supports user-defined locales or custom messages the same way EssentialsX plugin supports them. You can change the plugin language by editing `locale` field in config.yml. Currently the plugin supports locales `en` (English) and `zh_cn` (Simplified Chinese). If you have made a translation, consider supporting the plugin and submitting the locale to be available to everyone.
 
 # Creating a custom locale
 
