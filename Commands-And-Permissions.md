@@ -31,6 +31,8 @@
 - `/island info`
     + Shows useful info about the current island
     + If player `has islands.bypass.info` permission, they can also view private island's info and see more information like trusted players.
+- `/island settings`
+    + Island protection settings for current island
 
 ## Other
 - `/home (<id>)`
@@ -71,6 +73,7 @@
 | `islands.command.confirm`        | Confirm dangerous commands (True by default) |
 | `islands.command.moderate`       | Access island moderation                     |
 | `islands.command.info`           | Use /island info command                     |
+| `islands.command.settings`       | Use /island settings command                 |
 
 About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<size>`). Players will need that permission to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
@@ -95,6 +98,7 @@ About defined island sizes: When you define an island size, you will also create
 | `islands.bypass.queue`           | New queue items will be before all the others                                   |
 | `islands.bypass.queue.limit`     | You can have multiple queue items instead of just one at time.                  |
 | `islands.bypass.info`            | Show any island's info, access to more information.                             |
+| `islands.bypass.settings`        | Use /island settings on any island                                              |
 
 
 Permission groups that you'd expect are also implemented:
