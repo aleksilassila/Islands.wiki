@@ -99,6 +99,7 @@ About defined island sizes: When you define an island size, you will also create
 | `islands.bypass.trust.list`        | List any island's trusted players                                                 | `op`    |  
 | `islands.bypass.untrust`           | Remove trusted person from anyone's island                                        | `op`    |  
 | `islands.bypass.protection`        | Interact with anyone's island                                                     | `op`    |  
+| `islands.bypass.plotprotection`    | Interact anywhere **as long as you own the current island plot**.                 | `op`    |  
 | `islands.bypass.home`              | Use /home from anywhere                                                           | `op`    |  
 | `islands.bypass.setspawn`          | Use /island setspawn on anyone's island                                           | `op`    |  
 | `islands.bypass.econonmy`          | Bypass economy restrictions, islands are free                                     | `op`    |  
