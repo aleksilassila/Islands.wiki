@@ -19,7 +19,7 @@ This is because the world specified in `level-name` holds player inventory data.
 
 **Should you not set the world generator for `islands` world, your islands will spawn in normal world instead of an empty one.** If you are using Multiverse to create the world, still add the necessary lines to bukkit.yml **before** you create the world. Multiverse with this plugin is known to cause some issues with world generation.
 
-To enable island protection, GriefPrevention plugin must be installed on the server.
+GriefPrevention plugin is also required on the server to enable island protection.
 Islands plugin uses GP to claim new islands for players, and should not interfere with your existing claims in other worlds.
 See [GriefPrevention And Protecting](GriefPrevention-and-Protecting) page for more information about protecting and GP.
 
