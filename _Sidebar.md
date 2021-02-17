@@ -1,6 +1,7 @@
 ## Getting Started
 - [Home](Home)
 - [Commands And Permissions](Commands-And-Permissions)
+- [GriefPrevention And Protecting](GriefPrevention-and-Protecting)
 ## Configuration
 - [How does it work](How-does-it-work)
 - [config.yml](config.yml)
