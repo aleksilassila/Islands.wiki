@@ -21,7 +21,7 @@ This is because the world specified in `level-name` holds player inventory data.
 
 To enable island protection, GriefPrevention plugin must be installed on the server.
 Islands plugin uses GP to claim new islands for players, and should not interfere with your existing claims in other worlds.
-See [this](How-does-it-work) page for more information about protecting and GP.
+See [GriefPrevention And Protecting](GriefPrevention-and-Protecting) page for more information about protecting and GP.
 
 Also it is recommended to allocate > 2GB of memory (bare minimum!) to the server, 
 since the plugin needs 2 additional worlds to be active (wilderness and islandSource worlds).
