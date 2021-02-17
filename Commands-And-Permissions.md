@@ -11,7 +11,9 @@
 - `/island clear`
     + This command is meant for admins only. Deletes island from config and clears island plot.
 - `/island give <player>`, transfers island ownership
-    + It's also probably a good idea to not give players access to this command if you are planning on restricting number of islands per player. If player has permission `islands.bypass.give`, they can do `/island give` with no arguments to remove the owner (=Set island as server island). Islands with no owner are "official" islands and get special glowing effect in /visit gui menu.
+    + It's also probably a good idea to not give players access to this command if you are planning on restricting number of islands per player. 
+    + If player has permission `islands.bypass.give`, they can do `/island give` with no arguments to remove the owner (=Set island as server island). Islands with no owner are "official" islands and get special glowing effect in /visit gui menu.
+    + Also handles transferring claims to the new owner
 - `/island name <name>`
     + Allows other players to `/visit <name>`. It is probably a good idea to name spawn island as "Spawn", this way players can do `/vi spawn` and you don't need `/spawn` command.
 - `/island unname`
@@ -31,8 +33,6 @@
 - `/island info`
     + Shows useful info about the current island
     + If player `has islands.bypass.info` permission, they can also view private island's info and see more information like trusted players.
-- `/island settings`
-    + Island protection settings for current island
 
 ## Other
 - `/home (<id>)`
@@ -42,9 +42,6 @@
     + List all player's islands
 - `/visit <name>`, `/vi <name>`
     + Visit public island. `/visit` without arguments opens gui menu that can be used to browse public islands.
-- `/trust <player>`
-    + Allows target player to interact with blocks and entities of your island
-- `/untrust <player>`
 
 # Permissions
 
@@ -62,10 +59,7 @@
 | `islands.command.name`                          | Name island                                            | `op`    |  
 | `islands.command.unname`                        | Unname island                                          | `op`    |  
 | `islands.command.home`                          | Use /home command                                      | `true`  |  
-| `islands.command.home.list`                     | Use /homes command                                     | `true`  |  
-| `islands.command.trust`                         | Trust person                                           | `op`    |  
-| `islands.command.trust.list`                    | List island's trusted players                          | `op`    |  
-| `islands.command.untrust`                       | Untrust person                                         | `op`    |  
+| `islands.command.home.list`                     | Use /homes command                                     | `true`  |   
 | `islands.command.visit`                         | Visit island                                           | `true`  |  
 | `islands.command.setspawn`                      | Set island spawnpoint                                  | `true`  |  
 | `islands.command.setspawnisland`                | Set island as spawn island                             | `op`    |  
@@ -73,14 +67,6 @@
 | `islands.command.confirm`                       | Confirm dangerous commands                             | `true`  |  
 | `islands.command.moderate`                      | Access island moderation                               | `op`    |  
 | `islands.command.info`                          | Use /island info command                               | `op`    |  
-| `islands.command.settings`                      | Use /island settings command                           | `op`    |  
-| `islands.command.trust.general.buildProtection` | Allow toggling general build protection                | `op`    |  
-| `islands.command.trust.general.containerTrust`  | Allow toggling general container protection            | `true`  |  
-| `islands.command.trust.general.doorTrust`       | Allow toggling general door protection                 | `true`  |  
-| `islands.command.trust.general.utilityTrust`    | Allow toggling general utility protection              | `true`  |  
-| `islands.command.trust.containerTrust`          | Allow toggling container protection for trusted player | `true`  |  
-| `islands.command.trust.doorTrust`               | Allow toggling door protection for trusted player      | `true`  |  
-| `islands.command.trust.utilityTrust`            | Allow toggling utility protection for trusted player   | `true`  |  
 
 About defined island sizes: When you define an island size, you will also create a permission for it (`islands.command.create.<size>`). Players will need that permission to use that size. `islands.command.create.custom` allows players to create islands with any valid numerical diameter.
 
@@ -95,18 +81,12 @@ About defined island sizes: When you define an island size, you will also create
 | `islands.bypass.give`              | Transfer any island's ownership / remove owner if no arguments provided           | `op`    |  
 | `islands.bypass.name`              | Name anyone's island                                                              | `op`    |  
 | `islands.bypass.unname`            | Unname anyone's island                                                            | `op`    |  
-| `islands.bypass.trust`             | Add trusted person to anyone's island                                             | `op`    |  
-| `islands.bypass.trust.list`        | List any island's trusted players                                                 | `op`    |  
-| `islands.bypass.untrust`           | Remove trusted person from anyone's island                                        | `op`    |  
-| `islands.bypass.protection`        | Interact with anyone's island                                                     | `op`    |  
-| `islands.bypass.plotprotection`    | Interact anywhere **as long as you own the current island plot**.                 | `op`    |  
 | `islands.bypass.home`              | Use /home from anywhere                                                           | `op`    |  
 | `islands.bypass.setspawn`          | Use /island setspawn on anyone's island                                           | `op`    |  
 | `islands.bypass.econonmy`          | Bypass economy restrictions, islands are free                                     | `op`    |  
 | `islands.bypass.queue`             | New queue items will be before all the others                                     | `op`    |  
 | `islands.bypass.queue.limit`       | You can have multiple queue items instead of just one at time.                    | `op`    |  
 | `islands.bypass.info`              | Show any island's info, access to more information.                               | `op`    |  
-| `islands.bypass.settings`          | Use /island settings on any island                                                | `op`    |  
 
 Permission groups that you'd expect are also implemented:
  - islands.*
@@ -114,4 +94,3 @@ Permission groups that you'd expect are also implemented:
  - islands.bypass.*
  - islands.command.home.*
  - islands.command.create.* (includes recreate)
- - islands.command.trust.*
