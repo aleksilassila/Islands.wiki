@@ -37,14 +37,7 @@ The plugin will generate `wilderness` world for you, which is where players will
 You can change the world name with `wildernessWorldName` in the plugin config.
 *Unless `wildernessWorldName` is the same as `level-name`, deleting this world should not wipe players' inventories.*
 
-If you are using plugins that define same commands as islands (home, visit), you can choose which command gets ran using [commands.yml](https://bukkit.gamepedia.com/Commands.yml). If you are using other home plugin with islands, you can [configure](config.yml) islands to use prefix /island before /islands:home command (/home -> /is home). Because Islands will still define the /home command (cannot be changed), you will have to add following lines to your `commands.yml` file under `aliases`:
-
-```
-  home:
-  - essentials:home
-```
-
-"essentials:home" is the wanted home command with plugin prefix. If you are using something else than essentials for your homes, replace "essentials" part with the name of that plugin.
+If you have issues with commands overlapping with each other, check out [commands.yml](https://bukkit.gamepedia.com/Commands.yml) on command aliases. I've written some example config lines and instructions [here](Aliases-And-commands.yml), too.
 
 That's all you need. However, this plugin can do much more than that. Check out these pages to further customize Islands:
 - [Commands And Permissions](Commands-And-Permissions)
@@ -52,6 +45,7 @@ That's all you need. However, this plugin can do much more than that. Check out 
 - [How does the plugin work?](How-does-it-work)
 - [Custom Island Shapes](Island-Shapes)
 - [Custom messages and locales](Messages-And-Locales)
+- [Aliases And commands.yml](Aliases-And-commands.yml)
 
 If you have a public server with my plugin, feel free to hit me up. I'd be happy to pay you a visit or even play a little :)
 
