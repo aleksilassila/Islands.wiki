@@ -7,3 +7,4 @@
 - [config.yml](config.yml)
 - [Island Shapes](Island-Shapes)
 - [Custom messages and locales](Messages-And-Locales)
+- [Aliases and commands.yml](Aliases-And-commands.yml)
