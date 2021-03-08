@@ -1,5 +1,7 @@
 # Custom Island Shapes
 
+## ARCHIVED: The plugin uses procedural shapes for all islands. This page is only for old plugin versions (< 5.0.2)
+
 ![Island Shapes](https://github.com/aleksilassila/Islands/raw/master/screenshots/functionality/shapes.png?raw=true)
 
 Islands allows configuring custom shapes in form of schematic files to act like a mask when creating an island. These schematic files are located in `plugins/Islands/shapes`. This feature requires WorldEdit to be installed.
