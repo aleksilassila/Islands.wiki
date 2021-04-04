@@ -3,7 +3,7 @@
 Here's an example config.yml with comments. When setting up the plugin for the first time, make sure `islandsWorldName` is set to right value (Preferably the same as `level-name` in server.properties). World defined in `islandsWorldName` is the one where islands are generated.
 
 ``` yaml
-islandsWorldName: world
+islandsWorldName: world                 # If this is something else than world, you have to do /mvimport on the world so that gp knows about it
 wildernessWorldName: wilderness
 
 defaultIslandLimit: 2                   # -1 to disable limit
