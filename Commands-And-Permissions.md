@@ -75,6 +75,7 @@ About defined island sizes: When you define an island size, you will also create
 | Permission                         | Description                                                                       | Default |  
 | ---------------------------------- | --------------------------------------------------------------------------------- | ------- |  
 | `islands.bypass.neutralTeleport`   | Allows taking neutral mobs with player to islands using /home                     | `true`  |  
+| `islands.bypass.plotprotection`    | Gives a player full control of their plots, (GPAccessWholePlot for an individual) | `op`    |  
 | `islands.bypass.islandLimit`       | Ignore island create limit                                                        | `op`    |  
 | `islands.bypass.recreate`          | Recreate anyone's island                                                          | `op`    |  
 | `islands.bypass.clear`             | Clear and delete anyone's island                                                  | `op`    |  
