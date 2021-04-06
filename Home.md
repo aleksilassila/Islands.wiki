@@ -23,7 +23,7 @@ GriefPrevention plugin is also required on the server to enable island protectio
 Islands plugin uses GP to claim new islands for players, and should not interfere with your existing claims in other worlds.
 See [GriefPrevention And Protecting](GriefPrevention-and-Protecting) page for more information about protecting and GP.
 
-Also it is recommended to allocate > 2GB of memory (bare minimum!) to the server, 
+Also it is recommended to allocate > 2GB of memory to the server, 
 since the plugin needs 2 additional worlds to be active (wilderness and islandSource worlds).
 If you experience server freezes when creating an island (like my demo server), 
 it's probably because your server can't handle all the worlds.
