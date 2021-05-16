@@ -65,7 +65,7 @@ excludeShapes:                          # These biomes won't use custom shapes a
 
 disableMobsOnIslands: true
 tpCooldownTime: 10                      # /home and /visit cooldown after damage.
-illegalIslandNames:                     # Blocked island names. Useful if you want to reserve name for "official" island
+illegalIslandNames:                     # Blocked island names. Useful if you want to reserve a name for "official" island
 #  - spawn
 wildernessCoordinateMultiplier: 4       # Player's x and z coordinates gets multiplied by this value when they jump to wilderness.
 voidTeleport: true                      # If disabled, void kills again in islandsWorld
@@ -73,6 +73,7 @@ islandDamage: false                     # Enable / disable damage on islands
 restrictIslandBlockFlows: true          # Let water / lava only flow inside a sphere containing island
 disableWilderness: false                # Disable wilderness, do not touch unless you know what you are doing
 allowHomeOnlyFromOverworld: true        # Disable /home in nether and end
+preserveWildernessPositions: false      # If enabled, players will continue where they left in the wilderness. Resets on server restarts.
 disableNeutralTeleports: false          # Disable teleporting neutrals from wilderness to islands with /home command
 teleportAllNameTagged: true             # Enable teleportation of all entities that have been named with name tags
 neutralTeleportRange: 2                 # How far neutrals are being teleported around the player
@@ -82,7 +83,8 @@ syncTime: true                          # Night skips will be synced between isl
 homeSubcommand: false                   # If true, /home will become /island home. Useful if you are using other plugins that define /home
 useProceduralShapes: true               # Procedurally generate hanging stalactite underneath islands.
 overrideBedSpawns: false                # When true, players respawn on spawn island instead of their beds.
-locale: en                              # Available: en, zh_cn
+confirmTimeout: 8                       # How long /is confirm is available
+locale: en                              # Available: en, zh_cn, ru
 
 enableIslandProtection: true            # Enable GriefPrevention integration
 overrideGriefPreventionWorlds: true     # Override gp world mode settings for wilderness and islands worlds
