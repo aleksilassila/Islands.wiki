@@ -51,7 +51,7 @@ If you have a public server with my plugin, feel free to hit me up. I'd be happy
 
 ## Support
 
-You can discuss this plugin at [SpigotMC](https://www.spigotmc.org/resources/islands-home-islands-with-biomes-for-improved-survival-experience.84303/). If you need help you can contact me there or in discord: 0x3A7F14#9316. If you find a bug, you can report it here by creating [an issue](https://github.com/aleksilassila/Islands/issues).
+You can discuss this plugin at [SpigotMC](https://www.spigotmc.org/resources/islands-home-islands-with-biomes-for-improved-survival-experience.84303/). If you need help you can contact me there or in discord: 0x3A7F14#0001. If you find a bug, you can report it here by creating [an issue](https://github.com/aleksilassila/Islands/issues).
 
 Note that this wiki is most likely full of typos, bad grammar or I may have explained some things unclearly. If you notice any major inconveniences, feel free to edit this wiki or hit me up.
 
