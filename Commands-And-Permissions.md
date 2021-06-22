@@ -51,7 +51,7 @@
 | ----------------------------------------------- | ------------------------------------------------------ | ------- |  
 | `islands.command`                               | Use /islands command.                                  | `true`  |  
 | `islands.command.create`                        | Create island                                          | `true`  |  
-| `islands.command.create.<size>`                 | Create / regenerate island with defined size           | `op`    |  
+| `islands.command.create.<size>`                 | Create / regenerate island with defined size (Replace <size> with size name, BIG for example)          | `op`    |  
 | `islands.command.create.custom`                 | Create / regenerate island with any undefined size     | `op`    |  
 | `islands.command.recreate`                      | Recreate island                                        | `true`  |  
 | `islands.command.clear`                         | Clear and delete island                                | `op`    |  
